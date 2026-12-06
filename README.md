@@ -33,3 +33,14 @@ Packaging: `scripts/package-linux`, `scripts/package-macos`,
 
 This edition was made with `DaedalusIDEs/scripts/make-edition` from
 DaedalusDevOps. Edition data lives in `packaging/editions.tsv`.
+
+## Source
+
+Daedalus Data is built from the shared Daedalus platform,
+[DaedalusIDEA](https://github.com/MrWizardTB/DaedalusIDEA), together with the
+other Daedalus IDEs. This repository holds its releases, brand and README;
+the code up to 4.3.1 is in this repository's history (tag `v4.3.1`).
+
+Build it from a DaedalusIDEA checkout:
+
+    cargo run --release -p daedalus-app --no-default-features --features edition-data
